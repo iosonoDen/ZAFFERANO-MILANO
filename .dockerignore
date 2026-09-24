@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+*.log
+tmp
+Menu_Seta_e_Zafferano.pdf
+Gemini_Generated_Image*
+Menù*

@@ -1,0 +1,94 @@
+{
+  "wordmark": "Zafferano Milano",
+  "restaurant": "ZAFFERANO MILANO",
+  "city": "MILANO",
+  "tagline": "Ristorante fine dining",
+  "address": "Via Monte Napoleone, Milano",
+  "courses": [
+    {
+      "id": "antipasti",
+      "label": "Antipasti",
+      "dishes": [
+        {
+          "name": "L'Uovo d'Oro",
+          "description": "Uovo morbido, spuma di patate, tartufo nero",
+          "price": "€ 28"
+        },
+        {
+          "name": "Fassona e Nocciola",
+          "description": "Battuta di fassona piemontese, maionese alla nocciola",
+          "price": "€ 32"
+        },
+        {
+          "name": "Crudo di Ricciola",
+          "description": "Agrumi di Sicilia, olio nuovo, finocchietto",
+          "price": "€ 34"
+        }
+      ]
+    },
+    {
+      "id": "primi",
+      "label": "Primi",
+      "dishes": [
+        {
+          "name": "Risotto alla Milanese",
+          "description": "Carnaroli, pistilli di zafferano, midollo",
+          "price": "€ 42",
+          "signature": true
+        },
+        {
+          "name": "Risotto Seta",
+          "description": "Carnaroli, zafferano in pistilli, foglia d'oro 24k",
+          "price": "€ 45"
+        },
+        {
+          "name": "Tagliolino al Tartufo",
+          "description": "Burro nocciola, tartufo nero, pecorino di grotta",
+          "price": "€ 48"
+        }
+      ]
+    },
+    {
+      "id": "secondi",
+      "label": "Secondi",
+      "dishes": [
+        {
+          "name": "La Milanese Assoluta",
+          "description": "Vitello in doppia panatura, maionese allo zafferano",
+          "price": "€ 55"
+        },
+        {
+          "name": "Branzino al Vapore",
+          "description": "Erbe del mercato, burro montato al limone",
+          "price": "€ 52"
+        },
+        {
+          "name": "Filetto alla Brace",
+          "description": "Riduzione al Barolo, scalogno glassato",
+          "price": "€ 58"
+        }
+      ]
+    },
+    {
+      "id": "dolci",
+      "label": "Dolci",
+      "dishes": [
+        {
+          "name": "Crema allo Zafferano",
+          "description": "Mandorla, miele di acacia, fior di sale",
+          "price": "€ 18"
+        },
+        {
+          "name": "Tiramisù al Pistacchio",
+          "description": "Mascarpone, caffè, granella tostata",
+          "price": "€ 16"
+        },
+        {
+          "name": "Fondente 70%",
+          "description": "Ganache, sale di Maldon, olio extravergine",
+          "price": "€ 18"
+        }
+      ]
+    }
+  ]
+}
