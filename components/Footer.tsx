@@ -1,47 +1,48 @@
 "use client";
 
-import { Reveal } from "@/components/Reveal";
-import { SplitTitle } from "@/components/SplitTitle";
 import { useLanguage } from "@/components/Language";
 import { site } from "@/lib/site";
 
 export function Footer() {
   const { t } = useLanguage();
+  const linkClass = "text-gold underline decoration-gold/50 underline-offset-4 hover:text-gold-soft";
 
   return (
-    <footer id="contatti" className="scroll-mt-28 px-6 pt-24 pb-16 md:px-8">
-      <SplitTitle text={t.contacts} className="text-center font-display text-5xl font-normal md:text-6xl" />
-      <Reveal>
-      <div className="mx-auto mt-12 max-w-xl text-center font-serif text-[17px] leading-8">
-        <a href={site.mapsUrl} className="underline decoration-gold/40 underline-offset-4 hover:text-gold-soft">
-          {site.addressLines[0]}
-          <br />
-          {site.addressLines[1]}
-        </a>
-        <p className="mt-4">
-          <a href={`mailto:${site.email}`} className="underline decoration-gold/40 underline-offset-4 hover:text-gold-soft">
-            {site.email}
-          </a>
-        </p>
+    <footer id="contatti" className="scroll-mt-28 border-t border-line">
+      <div className="mx-auto max-w-[1280px] px-5 pt-16 pb-12 md:px-10">
+        <h2 className="text-4xl font-medium">{t.contacts.title}</h2>
+        <div className="mt-8 grid gap-10 font-sans text-sm leading-7 text-body md:grid-cols-3">
+          <address className="not-italic">
+            {site.addressLines[0]}
+            <br />
+            {site.addressLines[1]}
+            <br />
+            {t.contacts.directions}
+            <br />
+            <a href={site.mapsUrl} className={linkClass}>
+              {t.contacts.maps}
+            </a>
+          </address>
+          <div>
+            <a href={site.phoneHref} className={linkClass}>
+              {site.phoneDisplay}
+            </a>
+            <br />
+            <a href={`mailto:${site.email}`} className={linkClass}>
+              {site.email}
+            </a>
+          </div>
+          <dl>
+            {t.contacts.hours.map((slot) => (
+              <div key={slot.label} className="flex justify-between gap-6 border-b border-line py-1">
+                <dt>{slot.label}</dt>
+                <dd>{slot.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <p className="mt-14 font-sans text-xs text-muted">© {new Date().getFullYear()} Zafferano Milano</p>
       </div>
-
-      <div className="mx-auto mt-16 max-w-xl">
-        <p className="text-center text-[12px] tracking-[0.22em] uppercase">{t.hoursTitle}</p>
-        <dl className="mt-6 space-y-3 font-serif text-base">
-          {t.hours.map((slot) => (
-            <div key={slot.label} className="flex items-baseline justify-between gap-6">
-              <dt>{slot.label}</dt>
-              <dd>{slot.value}</dd>
-            </div>
-          ))}
-        </dl>
-      </div>
-
-      <div className="mx-auto mt-20 flex max-w-xl flex-col items-center gap-3 border-t border-gold/20 pt-8 text-center text-sm">
-        <p>© {new Date().getFullYear()} Zafferano Milano</p>
-        <p>{t.address}</p>
-      </div>
-      </Reveal>
     </footer>
   );
 }

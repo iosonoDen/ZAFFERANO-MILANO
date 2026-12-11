@@ -1,10 +1,9 @@
 export const site = {
+  name: "Zafferano Milano",
   email: "prenotazioni@zafferanomilano.it",
-  addressLines: ["Via Monte Napoleone", "20121 Milano"],
-  mapsUrl: "https://maps.google.com/?q=Via+Monte+Napoleone,+Milano",
-  hours: [
-    { label: "Martedì — Sabato", value: "19:00 – 23:30" },
-    { label: "Domenica", value: "12:30 – 15:00" },
-    { label: "Lunedì", value: "Chiuso" },
-  ],
+  phoneDisplay: "+39 02 7600 1842",
+  phoneHref: "tel:+390276001842",
+  addressLines: ["Via Monte Napoleone 14", "20121 Milano"],
+  mapsUrl: "https://maps.google.com/?q=Via+Monte+Napoleone+14,+20121+Milano",
+  seats: 28,
 } as const;

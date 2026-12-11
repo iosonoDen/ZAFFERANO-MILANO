@@ -45,7 +45,7 @@ def load_menu():
         return json.load(handle)
 
 
-def generate_luxury_menu(filename="Menu_Seta_e_Zafferano.pdf"):
+def generate_luxury_menu(filename="Menu_Zafferano_Milano.pdf"):
     menu = load_menu()
     regular, bold, italic = register_fonts()
 
@@ -116,5 +116,5 @@ def generate_luxury_menu(filename="Menu_Seta_e_Zafferano.pdf"):
 
 
 if __name__ == "__main__":
-    target = sys.argv[1] if len(sys.argv) > 1 else "Menu_Seta_e_Zafferano.pdf"
+    target = sys.argv[1] if len(sys.argv) > 1 else "Menu_Zafferano_Milano.pdf"
     generate_luxury_menu(target)

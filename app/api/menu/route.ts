@@ -52,12 +52,12 @@ async function generateWithPython(scriptPath: string, outFile: string) {
 export async function GET() {
   const scriptPath = path.join(process.cwd(), "script_reportlab_backend.py");
   const tempDir = await mkdtemp(path.join(tmpdir(), "zafferano-"));
-  const outFile = path.join(tempDir, "Menu_Seta_e_Zafferano.pdf");
+  const outFile = path.join(tempDir, "Menu_Zafferano_Milano.pdf");
 
   try {
     await generateWithPython(scriptPath, outFile);
     const bytes = await readFile(outFile);
-    return pdfResponse(bytes, "Menu_Seta_e_Zafferano.pdf");
+    return pdfResponse(bytes, "Menu_Zafferano_Milano.pdf");
   } catch (error) {
     console.error("Generazione PDF non riuscita, uso il file statico.", error);
     try {

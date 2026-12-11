@@ -3,6 +3,7 @@ import data from "@/data/menu.json";
 export type Dish = {
   name: string;
   description: string;
+  descriptionEn: string;
   price: string;
   signature?: boolean;
 };
@@ -10,6 +11,7 @@ export type Dish = {
 export type Course = {
   id: string;
   label: string;
+  labelEn: string;
   dishes: Dish[];
 };
 
@@ -21,11 +23,3 @@ export const menu = {
   address: data.address,
   courses: data.courses as Course[],
 };
-
-export const heroLines = (() => {
-  const [lead, accent] = data.tagline.split(", ");
-  return {
-    lead: lead ?? data.tagline,
-    accent: accent ?? "",
-  };
-})();
