@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+.DS_Store
+*.log
+tmp
+.env
+.env.*
+Menu_Zafferano_Milano.pdf

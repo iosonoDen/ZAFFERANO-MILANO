@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-plex), system-ui, sans-serif;
+  --color-ink: #0b0a09;
+  --color-panel: #15120f;
+  --color-line: #2c261e;
+  --color-gold: #d9bc85;
+  --color-gold-soft: #f1e3c4;
+  --color-ivory: #ece4d4;
+  --color-body: #cfc5b2;
+  --color-muted: #a99d8a;
+}
+
+html {
+  background: #0b0a09;
+}
+
+body {
+  background: #0b0a09;
+  color: #ece4d4;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #d9bc85;
+  color: #0b0a09;
+}
+
+:focus-visible {
+  outline: 2px solid #d9bc85;
+  outline-offset: 3px;
+}
+
+a,
+button {
+  cursor: pointer;
+}
+
+.field {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #5a4c37;
+  background: transparent;
+  padding: 0.75rem 0;
+  color: #ece4d4;
+  font-size: 1.125rem;
+  outline: none;
+}
+
+.field:focus {
+  border-bottom-color: #d9bc85;
+}
+
+.field::placeholder {
+  color: #8c8170;
+}
+
+.field:focus-visible {
+  outline: none;
+}
+
+select.field,
+input.field[type="date"] {
+  color-scheme: dark;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: transform 0.7s ease, opacity 0.7s ease;
+}
+
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.scroll-smooth {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

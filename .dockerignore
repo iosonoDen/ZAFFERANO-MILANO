@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+*.log
+tmp
+Menu_Zafferano_Milano.pdf
+Gemini_Generated_Image*
+Menù*
