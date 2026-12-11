@@ -8,7 +8,7 @@ export function Footer() {
   const linkClass = "text-gold underline decoration-gold/50 underline-offset-4 hover:text-gold-soft";
 
   return (
-    <footer id="contatti" className="scroll-mt-28 border-t border-line">
+    <footer id="contact" className="scroll-mt-28 border-t border-line">
       <div className="mx-auto max-w-[1280px] px-5 pt-16 pb-12 md:px-10">
         <h2 className="text-4xl font-medium">{t.contacts.title}</h2>
         <div className="mt-8 grid gap-10 font-sans text-sm leading-7 text-body md:grid-cols-3">

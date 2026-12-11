@@ -50,7 +50,7 @@ async function generateWithPython(scriptPath: string, outFile: string) {
 }
 
 export async function GET() {
-  const scriptPath = path.join(process.cwd(), "script_reportlab_backend.py");
+  const scriptPath = path.join(process.cwd(), "scripts", "generate_menu_pdf.py");
   const tempDir = await mkdtemp(path.join(tmpdir(), "zafferano-"));
   const outFile = path.join(tempDir, "Menu_Zafferano_Milano.pdf");
 
@@ -59,14 +59,14 @@ export async function GET() {
     const bytes = await readFile(outFile);
     return pdfResponse(bytes, "Menu_Zafferano_Milano.pdf");
   } catch (error) {
-    console.error("Generazione PDF non riuscita, uso il file statico.", error);
+    console.error("PDF generation failed, serving the static file instead.", error);
     try {
       const fallback = await readFile(
         path.join(process.cwd(), "public", "menu", "menu-zafferano-milano.pdf"),
       );
       return pdfResponse(fallback, "Menu_Zafferano_Milano.pdf");
     } catch {
-      return Response.json({ error: "Impossibile generare il menù." }, { status: 500 });
+      return Response.json({ error: "Could not generate the menu." }, { status: 500 });
     }
   } finally {
     await rm(tempDir, { recursive: true, force: true });

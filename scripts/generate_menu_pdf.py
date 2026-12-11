@@ -9,7 +9,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 from reportlab.lib import colors
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 
 FONT_SETS = [
     (
@@ -112,7 +112,7 @@ def generate_luxury_menu(filename="Menu_Zafferano_Milano.pdf"):
 
     draw_footer()
     c.save()
-    print(f"Menù generato con successo: {filename}")
+    print(f"Menu PDF written to {filename}")
 
 
 if __name__ == "__main__":

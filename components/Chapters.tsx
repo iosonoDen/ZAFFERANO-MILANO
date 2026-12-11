@@ -27,8 +27,8 @@ export function Chapters() {
 
   return (
     <Reveal className="mx-auto flex max-w-[1280px] flex-wrap gap-14 px-5 pt-24 md:gap-20 md:px-10">
-      <Chapter id="sala" title={t.sala.title} paragraphs={t.sala.paragraphs} />
-      <Chapter id="cucina" title={t.cucina.title} paragraphs={t.cucina.paragraphs} />
+      <Chapter id="room" title={t.sala.title} paragraphs={t.sala.paragraphs} />
+      <Chapter id="kitchen" title={t.cucina.title} paragraphs={t.cucina.paragraphs} />
     </Reveal>
   );
 }

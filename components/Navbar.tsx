@@ -13,7 +13,7 @@ export function Navbar() {
         <a href="#top" className="shrink-0" aria-label="Zafferano Milano">
           <Image src="/images/logo.png" alt="" width={652} height={436} priority className="h-11 w-auto md:h-14" />
         </a>
-        <nav aria-label="Sezioni" className="order-3 -mx-1 flex w-full gap-6 overflow-x-auto md:order-none md:w-auto md:flex-1 md:justify-center">
+        <nav aria-label={t.navLabel} className="order-3 -mx-1 flex w-full gap-6 overflow-x-auto md:order-none md:w-auto md:flex-1 md:justify-center">
           {t.nav.map((link) => (
             <a
               key={link.href}
@@ -33,7 +33,7 @@ export function Navbar() {
           >
             {t.langSwitch}
           </button>
-          <LinkButton href="#prenota">{t.book}</LinkButton>
+          <LinkButton href="#book">{t.book}</LinkButton>
         </div>
       </div>
     </header>

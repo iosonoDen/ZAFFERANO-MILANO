@@ -12,7 +12,7 @@ export default function HomePage() {
     <>
       <SkipLink />
       <Navbar />
-      <main id="contenuto">
+      <main id="content">
         <Hero />
         <Chapters />
         <Menu />

@@ -16,7 +16,7 @@ export function Hero() {
           <h1 className="mt-5 text-[44px] leading-[1.04] font-medium md:text-[68px]">{t.hero.title}</h1>
           <p className="mt-7 max-w-[34ch] text-xl leading-normal text-body md:text-[22px]">{t.hero.lead}</p>
           <div className="mt-9 flex flex-wrap gap-4">
-            <LinkButton href="#prenota">{t.book}</LinkButton>
+            <LinkButton href="#book">{t.book}</LinkButton>
             <LinkButton href={site.phoneHref} variant="outline">
               {t.call} {site.phoneDisplay}
             </LinkButton>

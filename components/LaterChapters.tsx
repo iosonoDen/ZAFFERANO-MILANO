@@ -21,7 +21,7 @@ export function LaterChapters() {
         />
       </div>
       <div className="space-y-12 bg-panel p-8 md:p-12">
-        <section id="cantina" className="scroll-mt-28">
+        <section id="wine" className="scroll-mt-28">
           <h2 className="text-4xl font-medium">{t.cantina.title}</h2>
           <div className="mt-4 space-y-3 text-xl leading-relaxed text-body">
             {t.cantina.paragraphs.map((paragraph) => (
@@ -29,7 +29,7 @@ export function LaterChapters() {
             ))}
           </div>
         </section>
-        <section id="privata" className="scroll-mt-28">
+        <section id="private-room" className="scroll-mt-28">
           <h2 className="text-4xl font-medium">{t.privata.title}</h2>
           <div className="mt-4 space-y-3 text-xl leading-relaxed text-body">
             {t.privata.paragraphs.map((paragraph) => (

@@ -20,12 +20,12 @@ export function Reservation() {
     const form = event.currentTarget;
     const data = new FormData(form);
     const body = [
-      `${f.name}: ${data.get("nome")}`,
+      `${f.name}: ${data.get("name")}`,
       `${f.email}: ${data.get("email")}`,
-      `${f.date}: ${data.get("data")}`,
-      `${f.time}: ${data.get("ora")}`,
-      `${f.guests}: ${data.get("ospiti")}`,
-      `${f.notes}: ${data.get("note") || "—"}`,
+      `${f.date}: ${data.get("date")}`,
+      `${f.time}: ${data.get("time")}`,
+      `${f.guests}: ${data.get("guests")}`,
+      `${f.notes}: ${data.get("notes") || "—"}`,
     ].join("\n");
 
     openMail(t.reserve.mailSubject, body);
@@ -34,7 +34,7 @@ export function Reservation() {
   }
 
   return (
-    <section id="prenota" className="scroll-mt-28 border-t border-line">
+    <section id="book" className="scroll-mt-28 border-t border-line">
       <div className="mx-auto flex max-w-[1280px] flex-wrap gap-14 px-5 py-24 md:gap-16 md:px-10">
         <div className="min-w-0 flex-[1_1_300px]">
           <h2 className="text-5xl font-medium">{t.reserve.title}</h2>
@@ -48,7 +48,7 @@ export function Reservation() {
           <div className="grid gap-x-10 gap-y-6 sm:grid-cols-2">
             <label className="block text-sm text-muted">
               {f.name}
-              <input className="field font-serif" name="nome" autoComplete="name" required />
+              <input className="field font-serif" name="name" autoComplete="name" required />
             </label>
             <label className="block text-sm text-muted">
               {f.email}
@@ -56,11 +56,11 @@ export function Reservation() {
             </label>
             <label className="block text-sm text-muted">
               {f.date}
-              <input className="field font-serif" type="date" name="data" required />
+              <input className="field font-serif" type="date" name="date" required />
             </label>
             <label className="block text-sm text-muted">
               {f.time}
-              <select className="field font-serif" name="ora" defaultValue="20:00" required>
+              <select className="field font-serif" name="time" defaultValue="20:00" required>
                 <optgroup label={f.dinner}>
                   {dinnerTimes.map((time) => (
                     <option key={time}>{time}</option>
@@ -75,7 +75,7 @@ export function Reservation() {
             </label>
             <label className="block text-sm text-muted">
               {f.guests}
-              <select className="field font-serif" name="ospiti" defaultValue="2" required>
+              <select className="field font-serif" name="guests" defaultValue="2" required>
                 {Array.from({ length: maxGuests }, (_, index) => index + 1).map((count) => (
                   <option key={count} value={count}>
                     {count}
@@ -85,7 +85,7 @@ export function Reservation() {
             </label>
             <label className="block text-sm text-muted sm:col-span-2">
               {f.notes}
-              <textarea className="field resize-none font-serif" name="note" rows={3} placeholder={f.notesPlaceholder} />
+              <textarea className="field resize-none font-serif" name="notes" rows={3} placeholder={f.notesPlaceholder} />
             </label>
           </div>
           <button type="submit" className={`${buttonStyles.solid} mt-10`}>
