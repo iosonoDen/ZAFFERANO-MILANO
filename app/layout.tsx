@@ -1,21 +1,26 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, IBM_Plex_Sans } from "next/font/google";
+import { Bodoni_Moda, EB_Garamond, Jost } from "next/font/google";
 import { Providers } from "@/components/Providers";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-const serif = Cormorant_Garamond({
+const display = Bodoni_Moda({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
+  variable: "--font-bodoni",
   display: "swap",
 });
 
-const sans = IBM_Plex_Sans({
+const serif = EB_Garamond({
   subsets: ["latin"],
   weight: ["400", "500"],
-  variable: "--font-plex",
+  variable: "--font-garamond",
+  display: "swap",
+});
+
+const sans = Jost({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-jost",
   display: "swap",
 });
 
@@ -37,7 +42,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0b0a09",
+  themeColor: "#101813",
   colorScheme: "dark",
 };
 
@@ -71,7 +76,7 @@ const restaurantJsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="it" className={`${serif.variable} ${sans.variable} scroll-smooth`}>
+    <html lang="it" className={`${display.variable} ${serif.variable} ${sans.variable} scroll-smooth`}>
       <body className="bg-ink font-serif text-ivory antialiased">
         <script
           type="application/ld+json"

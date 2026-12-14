@@ -4,7 +4,7 @@ Website for Zafferano Milano, a restaurant on Via Monte Napoleone in Milan.
 
 Zafferano Milano is a fictional restaurant. The phone number, street number, chef and figures on the site are made up. The site itself is a working Next.js app.
 
-**Version:** 1.0.2
+**Version:** 1.1.0
 
 ## What the site does
 
@@ -19,7 +19,7 @@ Zafferano Milano is a fictional restaurant. The phone number, street number, che
 
 - Next.js 15 (App Router), React 19, TypeScript
 - Tailwind CSS 4
-- Cormorant Garamond and IBM Plex Sans via `next/font`
+- Bodoni Moda, EB Garamond and Jost via `next/font`
 - Python 3 and ReportLab for the menu PDF (optional, see below)
 
 ## Getting started
@@ -82,6 +82,14 @@ docker run -p 3000:3000 zafferano-milano
 ```
 
 ## Changelog
+
+### 1.1.0
+
+- New "Boiserie" look: bottle green and brass, Bodoni Moda headings, ivory buttons, a brass rule under section titles.
+- Menu shown as a card with dotted price leaders.
+- Mobile navigation collapses into a "Sections" menu, so no link is cut off.
+- Sentence-case labels and headlines without a final period.
+- Added the unslop and ui-ux-pro-max agent skills under `.claude/skills/`.
 
 ### 1.0.2
 

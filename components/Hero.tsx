@@ -10,39 +10,44 @@ export function Hero() {
 
   return (
     <>
-      <section id="top" className="mx-auto flex max-w-[1280px] flex-wrap items-center gap-12 px-5 pt-12 pb-16 md:gap-14 md:px-10 md:pt-16">
-        <div className="min-w-0 flex-[1_1_420px]">
-          <p className="font-sans text-[13px] tracking-[0.08em] text-gold uppercase">{t.hero.eyebrow}</p>
-          <h1 className="mt-5 text-[44px] leading-[1.04] font-medium md:text-[68px]">{t.hero.title}</h1>
-          <p className="mt-7 max-w-[34ch] text-xl leading-normal text-body md:text-[22px]">{t.hero.lead}</p>
-          <div className="mt-9 flex flex-wrap gap-4">
+      <section
+        id="top"
+        className="mx-auto grid max-w-[1280px] gap-10 px-6 pt-14 pb-16 md:px-10 lg:grid-cols-[5fr_6fr] lg:items-center lg:gap-18 lg:pt-18 lg:pb-22"
+      >
+        <div className="min-w-0">
+          <p className="font-sans text-sm text-brass-text">{t.hero.eyebrow}</p>
+          <h1 className="mt-6 font-display text-[46px] leading-[1.06] tracking-[-0.015em] text-balance md:text-[76px]">
+            {t.hero.title}
+          </h1>
+          <p className="mt-6 max-w-[34ch] text-[21px] leading-normal text-body">{t.hero.lead}</p>
+          <div className="mt-9 flex flex-wrap gap-3">
             <LinkButton href="#book">{t.book}</LinkButton>
             <LinkButton href={site.phoneHref} variant="outline">
               {t.call} {site.phoneDisplay}
             </LinkButton>
           </div>
         </div>
-        <figure className="min-w-0 flex-[1_1_480px]">
-          <div className="relative aspect-[4/5] overflow-hidden">
+        <figure className="min-w-0">
+          <div className="relative aspect-[4/5] overflow-hidden border border-line">
             <Image
               src="/images/dish.jpg"
               alt={t.hero.imageAlt}
               fill
               priority
-              sizes="(min-width: 1024px) 600px, 100vw"
+              sizes="(min-width: 1024px) 640px, 100vw"
               className="object-cover"
             />
           </div>
-          <figcaption className="mt-3 font-sans text-xs text-muted">{t.hero.caption}</figcaption>
+          <figcaption className="mt-3 font-sans text-[13px] text-muted">{t.hero.caption}</figcaption>
         </figure>
       </section>
 
-      <section aria-label={t.contacts.hoursTitle} className="border-y border-line">
-        <dl className="mx-auto grid max-w-[1280px] grid-cols-2 gap-6 px-5 py-7 font-sans text-sm leading-normal md:grid-cols-4 md:px-10">
+      <section aria-label={t.contacts.hoursTitle} className="border-y border-line bg-panel">
+        <dl className="mx-auto grid max-w-[1280px] grid-cols-2 gap-x-6 gap-y-5 px-6 py-7 text-sm leading-normal md:grid-cols-4 md:px-10">
           {t.facts.map((fact) => (
             <div key={fact.label}>
-              <dt className="text-muted">{fact.label}</dt>
-              <dd className="text-ivory">{fact.value}</dd>
+              <dt className="font-sans text-muted">{fact.label}</dt>
+              <dd className="mt-0.5 font-display text-xl text-ivory">{fact.value}</dd>
             </div>
           ))}
         </dl>

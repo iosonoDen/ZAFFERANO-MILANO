@@ -34,17 +34,17 @@ export function Reservation() {
   }
 
   return (
-    <section id="book" className="scroll-mt-28 border-t border-line">
-      <div className="mx-auto flex max-w-[1280px] flex-wrap gap-14 px-5 py-24 md:gap-16 md:px-10">
-        <div className="min-w-0 flex-[1_1_300px]">
-          <h2 className="text-5xl font-medium">{t.reserve.title}</h2>
-          <p className="mt-5 max-w-[36ch] text-xl leading-relaxed text-body">{t.reserve.lead}</p>
+    <section id="book" className="scroll-mt-24 border-t border-line">
+      <div className="mx-auto grid max-w-[1280px] gap-14 px-6 py-26 md:px-10 lg:grid-cols-[4fr_7fr] lg:gap-20">
+        <div className="min-w-0">
+          <h2 className="rule font-display text-[40px] leading-[1.1] md:text-[52px]">{t.reserve.title}</h2>
+          <p className="mt-6 max-w-[36ch] text-xl leading-relaxed text-body">{t.reserve.lead}</p>
           <LinkButton href={site.phoneHref} variant="outline" className="mt-8">
             {t.call} {site.phoneDisplay}
           </LinkButton>
         </div>
 
-        <form onSubmit={handleSubmit} className="min-w-0 flex-[2_1_520px] font-sans">
+        <form onSubmit={handleSubmit} className="min-w-0 font-sans">
           <div className="grid gap-x-10 gap-y-6 sm:grid-cols-2">
             <label className="block text-sm text-muted">
               {f.name}
@@ -91,7 +91,7 @@ export function Reservation() {
           <button type="submit" className={`${buttonStyles.solid} mt-10`}>
             {f.submit}
           </button>
-          <p className="mt-4 min-h-5 text-sm text-gold-soft" role="status">
+          <p className="mt-4 min-h-5 text-sm text-brass-text" role="status">
             {sent ? t.reserve.sent : ""}
           </p>
         </form>

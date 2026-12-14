@@ -1,35 +1,38 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
-  --font-sans: var(--font-plex), system-ui, sans-serif;
-  --color-ink: #0b0a09;
-  --color-panel: #15120f;
-  --color-line: #2c261e;
-  --color-gold: #d9bc85;
-  --color-gold-soft: #f1e3c4;
-  --color-ivory: #ece4d4;
-  --color-body: #cfc5b2;
-  --color-muted: #a99d8a;
+  --font-display: var(--font-bodoni), Didot, Georgia, serif;
+  --font-serif: var(--font-garamond), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jost), system-ui, sans-serif;
+  --color-ink: #101813;
+  --color-panel: #16211b;
+  --color-line: rgb(237 230 214 / 0.1);
+  --color-line-strong: rgb(237 230 214 / 0.28);
+  --color-brass: #c4a165;
+  --color-brass-text: #d2b27a;
+  --color-ivory: #ede6d6;
+  --color-ivory-hover: #fff8ea;
+  --color-body: #c8c0ae;
+  --color-muted: #9b9584;
 }
 
 html {
-  background: #0b0a09;
+  background: #101813;
 }
 
 body {
-  background: #0b0a09;
-  color: #ece4d4;
+  background: #101813;
+  color: #ede6d6;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: #d9bc85;
-  color: #0b0a09;
+  background: #c4a165;
+  color: #101813;
 }
 
 :focus-visible {
-  outline: 2px solid #d9bc85;
+  outline: 2px solid #d2b27a;
   outline-offset: 3px;
 }
 
@@ -38,23 +41,42 @@ button {
   cursor: pointer;
 }
 
+/* Signature detail: a short brass rule under every section title */
+.rule::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 1px;
+  margin-top: 20px;
+  background: #c4a165;
+}
+
+.dish-leader {
+  flex: 1;
+  min-width: 16px;
+  transform: translateY(-5px);
+  border-bottom: 1px dotted rgb(237 230 214 / 0.28);
+}
+
 .field {
   width: 100%;
   border: 0;
-  border-bottom: 1px solid #5a4c37;
+  border-bottom: 1px solid rgb(237 230 214 / 0.28);
+  border-radius: 0;
   background: transparent;
   padding: 0.75rem 0;
-  color: #ece4d4;
-  font-size: 1.125rem;
+  color: #ede6d6;
+  font-size: 1.1875rem;
   outline: none;
+  transition: border-color 0.2s ease;
 }
 
 .field:focus {
-  border-bottom-color: #d9bc85;
+  border-bottom-color: #c4a165;
 }
 
 .field::placeholder {
-  color: #8c8170;
+  color: #9b9584;
 }
 
 .field:focus-visible {

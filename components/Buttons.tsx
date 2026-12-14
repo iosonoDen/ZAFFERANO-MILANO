@@ -9,11 +9,11 @@ type LinkButtonProps = {
 };
 
 const base =
-  "inline-flex min-h-11 items-center justify-center px-5 py-3 font-sans text-sm font-medium transition-colors duration-200";
+  "inline-flex min-h-12 items-center justify-center px-6 font-sans text-[15px] font-medium transition-colors duration-200 active:scale-[0.98]";
 
 export const buttonStyles = {
-  solid: cn(base, "bg-gold text-ink hover:bg-gold-soft"),
-  outline: cn(base, "border border-[#5a4c37] text-ivory hover:border-gold hover:text-gold-soft"),
+  solid: cn(base, "bg-ivory text-ink hover:bg-ivory-hover"),
+  outline: cn(base, "border border-line-strong text-ivory hover:border-ivory"),
 };
 
 export function LinkButton({ href, children, variant = "solid", className }: LinkButtonProps) {
