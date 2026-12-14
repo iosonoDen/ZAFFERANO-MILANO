@@ -11,12 +11,13 @@ export function LaterChapters() {
 
   return (
     <Reveal className="mx-auto grid max-w-[1280px] px-6 pb-26 md:px-10 lg:grid-cols-2">
-      <div className="relative min-h-80 md:min-h-full">
+      <div className="relative aspect-[4/5] lg:aspect-auto">
         <Image
-          src="/images/background.jpg"
+          src="/images/room.jpg"
           alt={t.cantina.imageAlt}
           fill
-          sizes="(min-width: 768px) 640px, 100vw"
+          quality={85}
+          sizes="(min-width: 1280px) 640px, (min-width: 1024px) 50vw, calc(100vw - 48px)"
           className="object-cover"
         />
       </div>

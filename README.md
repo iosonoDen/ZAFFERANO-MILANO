@@ -4,7 +4,7 @@ Website for Zafferano Milano, a restaurant on Via Monte Napoleone in Milan.
 
 Zafferano Milano is a fictional restaurant. The phone number, street number, chef and figures on the site are made up. The site itself is a working Next.js app.
 
-**Version:** 1.1.0
+**Version:** 1.1.1
 
 ## What the site does
 
@@ -73,7 +73,7 @@ components/           page sections (Hero, Menu, Reservation, ...)
 data/menu.json        dishes, prices, IT/EN descriptions
 lib/content.ts        all site copy, IT and EN
 lib/site.ts           phone, email, address
-public/images/        photos and logo
+public/images/        photos and logo (hero-dish.jpg and room.jpg are the 4:5 crops used on the page)
 public/menu/          static menu PDF (fallback)
 scripts/              menu PDF generator
 ```
@@ -104,6 +104,11 @@ docker run -p 3000:3000 zafferano-milano
 ```
 
 ## Changelog
+
+### 1.1.1
+
+- Sharp photos: the hero and room photos are now 4:5 crops (`hero-dish.jpg`, `room.jpg`) that match their frames, with `sizes` that match the real display width and quality 85. Before, wide photos were squeezed into tall frames and the browser downloaded a version about half as wide as needed, then stretched it.
+- README: new Design section.
 
 ### 1.1.0
 
