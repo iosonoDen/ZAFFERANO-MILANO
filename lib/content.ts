@@ -16,7 +16,7 @@ export const content = {
     ],
     hero: {
       eyebrow: "Ristorante · Milano",
-      title: "Risotto alla milanese con i pistilli, in Via Monte Napoleone.",
+      title: "Risotto alla milanese con i pistilli, in Via Monte Napoleone",
       lead: "Carnaroli tostato piano, brodo chiaro, midollo quando c’è. Cena dal martedì al sabato, pranzo la domenica.",
       imageAlt: "Tagliolino al tartufo nero su piatto scuro",
       caption: "Tagliolino, burro nocciola, tartufo nero · € 48",
@@ -111,7 +111,7 @@ export const content = {
     ],
     hero: {
       eyebrow: "Restaurant · Milan",
-      title: "Saffron risotto, made with whole threads, on Via Monte Napoleone.",
+      title: "Saffron risotto, made with whole threads, on Via Monte Napoleone",
       lead: "Carnaroli toasted slowly, a clear broth, bone marrow when we have it. Dinner Tuesday to Saturday, lunch on Sunday.",
       imageAlt: "Tagliolino with black truffle on a dark plate",
       caption: "Tagliolino, brown butter, black truffle · € 48",
