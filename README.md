@@ -4,12 +4,12 @@ Website for Zafferano Milano, a restaurant on Via Monte Napoleone in Milan.
 
 Zafferano Milano is a fictional restaurant. The phone number, street number, chef and figures on the site are made up. The site itself is a working Next.js app.
 
-**Version:** 1.1.0
+**Version:** 1.1.1
 
 ## What the site does
 
 - One page: dish photo and booking buttons first, then hours, the room and kitchen, the menu, the wine list, the private room, the booking form and contacts.
-- Italian and English copy, switched from the header. Italian is the default.
+- Italian and English copy, switched from the header (IT/EN). Italian is the default.
 - Menu tabs by course, read from `data/menu.json`.
 - Menu PDF download at `/api/menu`.
 - Booking form that opens the guest's email app with the request filled in (`mailto:`). There is no booking backend.
@@ -21,6 +21,26 @@ Zafferano Milano is a fictional restaurant. The phone number, street number, che
 - Tailwind CSS 4
 - Bodoni Moda, EB Garamond and Jost via `next/font`
 - Python 3 and ReportLab for the menu PDF (optional, see below)
+
+## Design
+
+The 1.1.0 look is called "Boiserie": a dark wood-panelled room in bottle green and brass.
+
+| Token | Value | Use |
+|---|---|---|
+| `ink` | `#101813` | page background |
+| `panel` | `#16211b` | menu card, wine block, hours strip, footer |
+| `ivory` | `#ede6d6` | headings, primary buttons |
+| `body` | `#c8c0ae` | paragraphs |
+| `muted` | `#9b9584` | captions, labels |
+| `brass` | `#c4a165` | rules, active tab, focus |
+
+- **Type:** Bodoni Moda for headings (`font-display`), EB Garamond for text (`font-serif`), Jost for interface text (`font-sans`).
+- **Signature:** a short brass rule under each section title (the `.rule` class in `app/globals.css`).
+- **Menu:** a card with tabs by course and dotted leaders up to the price.
+- **Mobile:** the section links sit behind a "Sezioni" / "Sections" button in the header.
+
+Colors and fonts are set once in `app/globals.css` (`@theme`) and `app/layout.tsx`.
 
 ## Getting started
 
@@ -43,7 +63,9 @@ Set `NEXT_PUBLIC_SITE_URL` to the public URL in production so Open Graph links r
 ## Project structure
 
 ```
+.claude/skills/       unslop and ui-ux-pro-max design skills
 app/
+  globals.css         colors, fonts, shared styles
   layout.tsx          fonts, metadata, structured data
   page.tsx            the one-page layout
   api/menu/route.ts   menu PDF download
@@ -51,7 +73,7 @@ components/           page sections (Hero, Menu, Reservation, ...)
 data/menu.json        dishes, prices, IT/EN descriptions
 lib/content.ts        all site copy, IT and EN
 lib/site.ts           phone, email, address
-public/images/        photos and logo
+public/images/        photos and logo (hero-dish.jpg and room.jpg are the 4:5 crops used on the page)
 public/menu/          static menu PDF (fallback)
 scripts/              menu PDF generator
 ```
@@ -82,6 +104,11 @@ docker run -p 3000:3000 zafferano-milano
 ```
 
 ## Changelog
+
+### 1.1.1
+
+- Sharp photos: the hero and room photos are now 4:5 crops (`hero-dish.jpg`, `room.jpg`) that match their frames, with `sizes` that match the real display width and quality 85. Before, wide photos were squeezed into tall frames and the browser downloaded a version about half as wide as needed, then stretched it.
+- README: new Design section.
 
 ### 1.1.0
 

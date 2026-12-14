@@ -30,11 +30,12 @@ export function Hero() {
         <figure className="min-w-0">
           <div className="relative aspect-[4/5] overflow-hidden border border-line">
             <Image
-              src="/images/dish.jpg"
+              src="/images/hero-dish.jpg"
               alt={t.hero.imageAlt}
               fill
               priority
-              sizes="(min-width: 1024px) 640px, 100vw"
+              quality={85}
+              sizes="(min-width: 1280px) 620px, (min-width: 1024px) 50vw, calc(100vw - 48px)"
               className="object-cover"
             />
           </div>
